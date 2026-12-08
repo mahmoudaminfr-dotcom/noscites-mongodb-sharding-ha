@@ -1,4 +1,4 @@
-﻿import sys
+import sys
 import polars as pl
 from pymongo import MongoClient
 

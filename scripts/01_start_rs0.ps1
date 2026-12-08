@@ -1,4 +1,4 @@
-﻿# scripts/01_start_rs0.ps1 - Demarrage de rs0 avec readiness polling actif et detection universelle
+# scripts/01_start_rs0.ps1 - Demarrage de rs0 avec readiness polling actif et detection universelle
 
 $ErrorActionPreference = "Stop"
 

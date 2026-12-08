@@ -1,4 +1,4 @@
-﻿# scripts/03_test_failover.ps1 - Test automatise et defensif du failover rs0
+# scripts/03_test_failover.ps1 - Test automatise et defensif du failover rs0
 
 Write-Host "=== 1. VERIFICATION DE L'ETAT INITIAL DU REPLICA SET ===" -ForegroundColor Cyan
 mongosh "mongodb://localhost:27018" --eval "rs.status().members.map(m => ({ name: m.name, stateStr: m.stateStr }))" --quiet

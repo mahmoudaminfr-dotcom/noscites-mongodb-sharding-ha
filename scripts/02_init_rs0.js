@@ -1,4 +1,4 @@
-﻿// A executer dans mongosh sur le port 27018 : mongosh "mongodb://localhost:27018"
+// A executer dans mongosh sur le port 27018 : mongosh "mongodb://localhost:27018"
 rs.initiate({
   _id: "rs0",
   members: [

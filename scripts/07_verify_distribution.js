@@ -1,4 +1,4 @@
-﻿// scripts/07_verify_distribution.js - Audit structurel, volumétrique et d'étanchéité physique par shard
+// scripts/07_verify_distribution.js - Audit structurel, volumétrique et d'étanchéité physique par shard
 
 const dbName = "noscites";
 const collName = "listings";
@@ -48,7 +48,7 @@ const countParis = (cityAgg.find(c => c._id === "Paris") || {}).total || 0;
 const countLyon = (cityAgg.find(c => c._id === "Lyon") || {}).total || 0;
 const totalIngested = countParis + countLyon;
 
-// 4. Assertions strictes sur les volumes attendus (Dataset OpenClassrooms figé)
+// 4. Assertions strictes sur les volumes attendus (Référentiel de recette figé)
 const EXPECTED_PARIS = 95885;
 const EXPECTED_LYON = 9973;
 const EXPECTED_TOTAL = EXPECTED_PARIS + EXPECTED_LYON; // 105 858
@@ -63,7 +63,7 @@ if (totalIngested !== EXPECTED_TOTAL) {
     throw new Error(`[ECHEC AUDIT] Volume total incorrect : attendu ${EXPECTED_TOTAL}, obtenu ${totalIngested}.`);
 }
 
-// 5. Vérification physique stricte de l'isolation géographique par shard (Exigence du mentor)
+// 5. Vérification physique stricte de l'isolation géographique par shard
 print("\n=======================================================");
 print("       VÉRIFICATION PHYSIQUE DE L'ISOLATION PAR SHARD  ");
 print("=======================================================");

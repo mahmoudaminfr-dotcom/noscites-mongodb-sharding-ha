@@ -70,7 +70,7 @@ function Wait-ReplicaSetPrimary {
     return $false
 }
 
-# 4. Nettoyage ciblé des processus du projet uniquement (Exigence du mentor)
+# 4. Nettoyage ciblé des processus du projet uniquement
 Write-Host "[0/4] Arrêt ciblé des anciennes instances du projet (chemins C:\data\sharding)..." -ForegroundColor Cyan
 $procs = Get-CimInstance Win32_Process -Filter "Name = 'mongod.exe' OR Name = 'mongos.exe'" -ErrorAction SilentlyContinue
 foreach ($p in $procs) {

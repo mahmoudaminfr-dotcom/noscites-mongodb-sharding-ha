@@ -1,4 +1,4 @@
-﻿// A executer dans mongosh sur le routeur : mongosh "mongodb://localhost:27024"
+// A executer dans mongosh sur le routeur : mongosh "mongodb://localhost:27024"
 
 // 1. Initialiser le Config Server si necessaire
 // rs.initiate({ _id: "csrs", configsvr: true, members: [{ _id: 0, host: "localhost:27021" }] })
